@@ -16,5 +16,7 @@ keeping references, and writing the document.
 
 Several of the projects are being rebuilt and change quickly. Each README says what works today.
 
-All projects are free software under the AGPL-3.0. The logos are stand-in sketches until
-hand-painted ones replace them.
+All projects are free software under the AGPL-3.0. If your company needs a commercial (non-AGPL)
+license or a separate support agreement, email [dev.scholz@mailbox.org](mailto:dev.scholz@mailbox.org).
+
+The logos are stand-in sketches until hand-painted ones replace them.
